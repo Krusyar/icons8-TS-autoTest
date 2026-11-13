@@ -1,0 +1,17 @@
+{
+  "name": "icons8-ts-autotest",
+  "version": "1.0.0",
+  "description": "Playwright + TypeScript E2E tests for icons8.com/icons",
+  "private": true,
+  "scripts": {
+    "test": "playwright test",
+    "report": "playwright show-report"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Krusyar/icons8-TS-autoTest.git"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.0"
+  }
+}

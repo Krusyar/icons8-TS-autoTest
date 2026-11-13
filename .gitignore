@@ -1,0 +1,7 @@
+node_modules/
+.env
+.DS_Store
+blob-report/
+playwright/.cache/
+AUTOTEST_REVIEW.md
+# playwright-report/ and test-results/ are intentionally tracked per assignment requirements

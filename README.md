@@ -48,22 +48,22 @@ npx playwright test
 
 ### Обязательные тесты по ТЗ
 
-1. **`tests/search.spec.ts` — `search for "cat" displays results, H1, and /cat in URL`**
+1. **`tests/search.spec.ts` — `valid query cat shows results`**
    - Открывает `/icons`, вводит `"cat"` в строку поиска и отправляет запрос.
    - Проверяет, что URL содержит `/icons/set/cat`, заголовок `H1` содержит `cat`, а карточки иконок в выдаче отображаются.
-2. **`tests/icon.spec.ts` — `clicking first available icon shows title and download button`**
+2. **`tests/icon.spec.ts` — `open first icon details`**
    - Открывает выдачу по запросу `"cat"`, кликает по **первой доступной** иконке (без привязки к конкретному ID или названию).
    - Проверяет, что открылась карточка детального просмотра, в которой видны заголовок иконки и кнопка `Download`.
 
 ### Дополнительные тесты (из блока «По желанию» Части Б)
 
-3. **`tests/filters.spec.ts` — `applying "Line" style filter updates URL and keeps results non-empty`**
+3. **`tests/filters.spec.ts` — `apply Line style filter`**
    - На странице результатов `"cat"` выбирает фильтр стиля `Line` в левой панели.
    - Проверяет синхронизацию состояния с URL (`cat--technique-line`) и то, что выдача остаётся непустой.
-4. **`tests/search.spec.ts` — `nonsense query shows empty state with Request icon action`**
+4. **`tests/search.spec.ts` — `nonsense query shows empty state`**
    - Вводит заведомо несуществующий запрос `"qwzxjkvbn"`.
    - Проверяет переход на `/icons/set/qwzxjkvbn`, отображение пустого состояния (`No icons found`) и наличие кнопки `Request icon`.
-5. **`tests/search.spec.ts` — `selecting "cat" from autocomplete suggestions navigates to results` (Свой сценарий)**
+5. **`tests/search.spec.ts` — `select cat from autocomplete` (Свой сценарий)**
    - Вводит префикс `"ca"` в строку поиска, дожидается появления выпадающего списка подсказок (`listbox`) и кликает по подсказке `"cat"`.
    - **Почему этот сценарий важен:** большинство пользователей выбирают подсказку из выпадающего списка, не допечатывая запрос до конца; поломка навигации по клику на подсказку напрямую снижает конверсию поиска в скачивание.
 

@@ -4,4 +4,6 @@ node_modules/
 blob-report/
 playwright/.cache/
 AUTOTEST_REVIEW.md
+Часть_В_Агенты_ИИ.md
+*.docx
 # playwright-report/ and test-results/ are intentionally tracked per assignment requirements
